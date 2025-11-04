@@ -2,6 +2,14 @@
   "name": "pose-landmarker-react-native",
   "version": "0.1.0",
   "description": "React Native bridge for MediaPipe Pose Landmarker (Android)",
+  "author": {
+    "name": "hsuna",
+    "email": "me@hsuna.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hsuna/pose-landmarker-react-native"
+  },
   "main": "index.js",
   "react-native": {
     "android": {
@@ -15,6 +23,5 @@
     "landmark",
     "vision"
   ],
-  "author": "",
   "license": "MIT"
 }
